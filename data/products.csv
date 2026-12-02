@@ -1,0 +1,30 @@
+product_id,product_name,category,unit_price,brand,stock_quantity
+1,Wireless Mouse,Electronics,799,Brand A,13
+2,Mechanical Keyboard,Electronics,2499,Brand C,41
+3,USB-C Hub,Electronics,1799,Brand B,27
+4,Bluetooth Speaker,Electronics,2199,Brand A,96
+5,Webcam,Electronics,3299,Brand A,85
+6,Power Bank,Electronics,1499,Brand D,14
+7,Headphones,Electronics,2999,Brand A,21
+8,Insulated Bottle,Home & Kitchen,699,Brand B,39
+9,Mixer Grinder,Home & Kitchen,3499,Brand A,81
+10,Storage Containers,Home & Kitchen,899,Brand B,93
+11,Desk Lamp,Home & Kitchen,1199,Brand D,38
+12,Electric Kettle,Home & Kitchen,1499,Brand D,85
+13,Bedsheet Set,Home & Kitchen,1599,Brand C,10
+14,Casual T-Shirt,Fashion,599,Brand B,99
+15,Running Shoes,Fashion,2499,Brand D,53
+16,Backpack,Fashion,1399,Brand C,29
+17,Denim Jeans,Fashion,1799,Brand B,53
+18,Cotton Kurta,Fashion,999,Brand A,21
+19,Wallet,Fashion,799,Brand D,22
+20,SQL for Beginners,Books,499,Brand C,54
+21,Data Analytics Handbook,Books,799,Brand C,15
+22,Business Strategy,Books,649,Brand D,78
+23,Python Basics,Books,549,Brand A,58
+24,Personal Finance,Books,399,Brand A,80
+25,Yoga Mat,Sports,899,Brand C,90
+26,Resistance Bands,Sports,499,Brand C,83
+27,Cricket Bat,Sports,1899,Brand B,100
+28,Waterproof Gym Bag,Sports,1299,Brand A,15
+29,Skipping Rope,Sports,299,Brand B,47

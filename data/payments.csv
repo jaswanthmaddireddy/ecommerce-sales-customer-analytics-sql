@@ -1,0 +1,321 @@
+order_id,payment_method,payment_status,amount,payment_date
+1,Credit Card,Paid,4748.1,2025-01-21
+2,Net Banking,Paid,1333.05,2025-01-15
+3,Cash on Delivery,Paid,858.05,2025-09-19
+4,Cash on Delivery,Paid,817.2,2025-05-16
+5,UPI,Paid,5635.2,2025-10-23
+6,UPI,Paid,4856.4,2025-06-21
+7,Net Banking,Paid,3460.65,2025-03-07
+8,Cash on Delivery,Paid,9655.2,2025-05-30
+9,Debit Card,Paid,2376.15,2025-03-28
+10,Credit Card,Paid,4657.3,2025-05-01
+11,Cash on Delivery,Paid,1087.2,2025-08-04
+12,UPI,Paid,2167.1,2025-03-20
+13,UPI,Paid,947.3,2025-10-15
+14,Cash on Delivery,Paid,2097,2025-08-18
+15,Debit Card,Paid,7915.2,2025-05-13
+16,Debit Card,Paid,1098,2025-05-28
+17,Credit Card,Paid,1117.3,2025-07-19
+18,Net Banking,Paid,2697,2025-02-04
+19,Net Banking,Failed,0,2025-01-07
+20,UPI,Paid,1851.3,2025-05-21
+21,Cash on Delivery,Refunded,4077.45,2025-03-07
+22,Net Banking,Paid,6648.1,2025-11-27
+23,Net Banking,Paid,3608.1,2025-06-17
+24,UPI,Paid,2997,2025-01-11
+25,UPI,Paid,5698.1,2025-03-08
+26,UPI,Paid,2227.2,2025-11-10
+27,Credit Card,Paid,1627.3,2025-04-12
+28,Net Banking,Paid,6746.25,2025-01-25
+29,Net Banking,Refunded,5799.6,2025-08-13
+30,Cash on Delivery,Paid,1398,2025-08-14
+31,Cash on Delivery,Paid,3837.1,2025-05-08
+32,Debit Card,Paid,1521.15,2025-07-01
+33,Net Banking,Paid,908.1,2025-04-11
+34,Credit Card,Paid,1287.3,2025-01-11
+35,Net Banking,Paid,7973.4,2025-10-11
+36,Cash on Delivery,Paid,10689.85,2025-04-11
+37,Debit Card,Paid,2136.45,2025-04-11
+38,Cash on Delivery,Refunded,8907.3,2025-01-24
+39,Net Banking,Paid,1523.05,2025-10-24
+40,UPI,Paid,748,2025-02-04
+41,Credit Card,Paid,1627.3,2025-06-06
+42,Net Banking,Paid,1617.1,2025-09-25
+43,Credit Card,Failed,0,2025-02-21
+44,Net Banking,Paid,1047.1,2025-02-08
+45,Net Banking,Paid,1287.3,2025-05-29
+46,Credit Card,Paid,12094.75,2025-03-02
+47,Debit Card,Paid,13045.3,2025-03-05
+48,UPI,Paid,1753.95,2025-06-15
+49,Credit Card,Paid,1617.1,2025-05-19
+50,Net Banking,Paid,7724.15,2025-08-15
+51,Net Banking,Paid,6746.1,2025-09-13
+52,UPI,Paid,4122.15,2025-07-28
+53,UPI,Paid,1048.05,2025-09-16
+54,Cash on Delivery,Paid,2306.45,2025-09-09
+55,UPI,Refunded,6597,2025-04-29
+56,Debit Card,Paid,2798,2025-06-02
+57,Cash on Delivery,Paid,398,2025-03-18
+58,Cash on Delivery,Paid,1617.1,2025-08-04
+59,Debit Card,Paid,2526.3,2025-08-20
+60,Credit Card,Refunded,1497,2025-04-09
+61,Net Banking,Paid,2046,2025-09-03
+62,Cash on Delivery,Paid,4398,2025-03-09
+63,Credit Card,Paid,1047.1,2025-03-18
+64,Cash on Delivery,Paid,3237.3,2025-02-11
+65,Debit Card,Paid,5704.15,2025-02-05
+66,Debit Card,Paid,698,2025-06-19
+67,UPI,Paid,5645.3,2025-04-04
+68,Net Banking,Paid,1617.1,2025-08-26
+69,Debit Card,Paid,2275.2,2025-08-18
+70,Cash on Delivery,Paid,2562.15,2025-02-24
+71,Cash on Delivery,Paid,1940.45,2025-07-24
+72,Debit Card,Paid,8547.15,2025-04-29
+73,Debit Card,Paid,5757.05,2025-02-21
+74,Credit Card,Paid,3760.45,2025-08-03
+75,Debit Card,Paid,7356.3,2025-06-03
+76,Cash on Delivery,Paid,4272.15,2025-07-25
+77,Credit Card,Paid,1521.15,2025-07-11
+78,Net Banking,Paid,2776.2,2025-02-02
+79,Credit Card,Paid,3822.45,2025-05-04
+80,UPI,Paid,2705.15,2025-03-22
+81,UPI,Paid,5769.25,2025-08-16
+82,Cash on Delivery,Paid,5015.15,2025-02-17
+83,Credit Card,Paid,9897,2025-04-23
+84,Credit Card,Paid,1398,2025-03-08
+85,UPI,Paid,2348.1,2025-05-02
+86,Debit Card,Paid,3738.3,2025-02-03
+87,Cash on Delivery,Paid,898,2025-01-26
+88,Net Banking,Paid,7771.05,2025-08-07
+89,Cash on Delivery,Paid,2137.3,2025-05-23
+90,UPI,Paid,9504.45,2025-09-19
+91,Net Banking,Paid,478.05,2025-04-30
+92,Credit Card,Paid,3018.1,2025-05-11
+93,Cash on Delivery,Paid,2847.15,2025-07-10
+94,Net Banking,Paid,5426.4,2025-07-01
+95,Net Banking,Paid,3738.3,2025-09-19
+96,Net Banking,Paid,7134.9,2025-05-23
+97,Debit Card,Paid,2997,2025-05-20
+98,UPI,Paid,1718.1,2025-03-17
+99,Debit Card,Paid,3496,2025-06-25
+100,UPI,Paid,1267.2,2025-11-16
+101,Cash on Delivery,Paid,668.05,2025-05-23
+102,Net Banking,Paid,11455.15,2025-06-07
+103,Credit Card,Paid,2997,2025-09-14
+104,UPI,Paid,2473.05,2025-07-26
+105,Net Banking,Paid,1618.05,2025-07-28
+106,Debit Card,Paid,1398,2025-08-27
+107,Net Banking,Paid,1677.05,2025-07-25
+108,Debit Card,Paid,5697,2025-09-20
+109,Credit Card,Paid,3056.3,2025-03-19
+110,Net Banking,Paid,2379.55,2025-10-17
+111,Debit Card,Paid,3732.35,2025-02-07
+112,Debit Card,Paid,1203.15,2025-01-23
+113,UPI,Paid,1596,2025-10-27
+114,UPI,Paid,1097,2025-09-02
+115,Net Banking,Paid,573.05,2025-05-09
+116,Debit Card,Paid,7596.2,2025-07-18
+117,Cash on Delivery,Paid,7015.1,2025-07-20
+118,UPI,Paid,4557.15,2025-11-02
+119,Net Banking,Paid,1617.1,2025-09-28
+120,Credit Card,Paid,8245.65,2025-06-25
+121,Credit Card,Paid,1357.2,2025-07-14
+122,Cash on Delivery,Refunded,897,2025-05-03
+123,Cash on Delivery,Failed,0,2025-08-30
+124,Debit Card,Paid,5607.45,2025-01-27
+125,Debit Card,Paid,1718.1,2025-02-12
+126,UPI,Paid,4557.15,2025-08-20
+127,UPI,Paid,6267.15,2025-02-12
+128,Net Banking,Paid,10435.6,2025-01-20
+129,Credit Card,Paid,1116.45,2025-01-13
+130,UPI,Paid,1626.45,2025-05-31
+131,Net Banking,Paid,2836.45,2025-02-28
+132,Credit Card,Paid,4497,2025-01-03
+133,Cash on Delivery,Paid,3198,2025-09-30
+134,Debit Card,Paid,6489.15,2025-05-11
+135,Credit Card,Paid,9249.3,2025-07-01
+136,Credit Card,Paid,2849.05,2025-08-25
+137,Cash on Delivery,Refunded,7497,2025-07-25
+138,Debit Card,Paid,997.2,2025-01-28
+139,Net Banking,Paid,2698.2,2025-08-16
+140,Net Banking,Paid,523.15,2025-05-19
+141,Debit Card,Paid,1446.3,2025-02-23
+142,UPI,Paid,4345.1,2025-08-16
+143,Cash on Delivery,Paid,4696.3,2025-11-23
+144,Debit Card,Paid,778.15,2025-02-05
+145,UPI,Paid,3238.2,2025-08-21
+146,UPI,Paid,2548.3,2025-05-26
+147,Debit Card,Paid,5897.2,2025-03-03
+148,Net Banking,Paid,6207.55,2025-08-22
+149,Credit Card,Paid,2597,2025-03-25
+150,Debit Card,Paid,948.15,2025-07-04
+151,Net Banking,Paid,1627.3,2025-06-08
+152,Net Banking,Paid,3598,2025-06-13
+153,UPI,Paid,6732.05,2025-03-09
+154,UPI,Paid,2376.15,2025-09-24
+155,UPI,Paid,3822.45,2025-06-06
+156,Cash on Delivery,Paid,898,2025-11-16
+157,Debit Card,Paid,3925.3,2025-11-28
+158,Debit Card,Paid,1446.3,2025-10-09
+159,Credit Card,Paid,2798,2025-02-09
+160,Debit Card,Paid,5146.3,2025-03-15
+161,Debit Card,Paid,3299,2025-05-06
+162,Credit Card,Paid,2056.1,2025-11-15
+163,UPI,Paid,7191.2,2025-06-10
+164,UPI,Paid,7406.2,2025-08-29
+165,Credit Card,Paid,908.1,2025-01-30
+166,Cash on Delivery,Paid,8247.2,2025-10-11
+167,Cash on Delivery,Paid,2598,2025-03-16
+168,Cash on Delivery,Paid,1596,2025-06-22
+169,Cash on Delivery,Paid,3565.75,2025-06-16
+170,UPI,Paid,683.1,2025-10-18
+171,Net Banking,Paid,2136.45,2025-11-20
+172,Credit Card,Paid,1176.3,2025-01-28
+173,UPI,Paid,4498.2,2025-05-06
+174,Cash on Delivery,Paid,12216.15,2025-04-18
+175,Credit Card,Paid,1797.3,2025-07-14
+176,Debit Card,Paid,6496.3,2025-11-28
+177,Net Banking,Paid,4272.15,2025-05-30
+178,Net Banking,Paid,6996,2025-10-23
+179,Net Banking,Paid,4386.15,2025-02-12
+180,Cash on Delivery,Paid,6372.45,2025-02-26
+181,Net Banking,Paid,1498,2025-04-30
+182,Net Banking,Paid,5698.1,2025-03-24
+183,Cash on Delivery,Failed,0,2025-02-01
+184,Net Banking,Failed,0,2025-04-01
+185,Cash on Delivery,Paid,353.15,2025-05-29
+186,Debit Card,Paid,7122.15,2025-04-10
+187,Cash on Delivery,Paid,10645.6,2025-06-24
+188,Credit Card,Paid,5055.15,2025-07-27
+189,UPI,Paid,4497,2025-10-26
+190,Credit Card,Paid,5127.15,2025-03-02
+191,Credit Card,Paid,6598,2025-06-04
+192,Cash on Delivery,Paid,3970.3,2025-11-10
+193,Cash on Delivery,Paid,4842.45,2025-07-06
+194,Debit Card,Paid,13104.45,2025-10-05
+195,UPI,Paid,3238.2,2025-09-19
+196,Debit Card,Paid,12096,2025-08-25
+197,Cash on Delivery,Paid,5141.15,2025-06-28
+198,Net Banking,Paid,1753.95,2025-08-19
+199,Cash on Delivery,Paid,9897,2025-06-28
+200,Net Banking,Refunded,3296.3,2025-01-15
+201,UPI,Paid,1202.3,2025-03-21
+202,Cash on Delivery,Paid,1596,2025-04-17
+203,Credit Card,Paid,998,2025-01-25
+204,Cash on Delivery,Paid,2823.2,2025-10-23
+205,Cash on Delivery,Paid,3308.65,2025-06-06
+206,Net Banking,Paid,1458.15,2025-06-16
+207,Credit Card,Paid,7045.65,2025-04-27
+208,Debit Card,Paid,8895,2025-05-05
+209,Cash on Delivery,Paid,1628.15,2025-07-14
+210,Debit Card,Paid,898,2025-04-17
+211,Credit Card,Paid,2091.15,2025-09-05
+212,Debit Card,Paid,4047.3,2025-08-30
+213,Debit Card,Paid,3042.2,2025-09-01
+214,Credit Card,Paid,1808.1,2025-03-22
+215,Net Banking,Refunded,897,2025-09-09
+216,Cash on Delivery,Paid,6017.1,2025-10-07
+217,Cash on Delivery,Paid,6372.45,2025-03-22
+218,Cash on Delivery,Paid,778.15,2025-09-09
+219,Net Banking,Paid,3473.15,2025-05-28
+220,Debit Card,Paid,1618.05,2025-09-30
+221,Credit Card,Paid,1998,2025-10-17
+222,Net Banking,Paid,2496,2025-07-14
+223,Debit Card,Paid,1203.15,2025-08-11
+224,Cash on Delivery,Paid,2473.05,2025-04-19
+225,Credit Card,Paid,4231.35,2025-06-12
+226,Net Banking,Paid,5595,2025-05-06
+227,UPI,Paid,2391.45,2025-02-23
+228,Debit Card,Paid,6151.35,2025-06-20
+229,UPI,Paid,1472.05,2025-10-28
+230,Net Banking,Paid,2298,2025-11-23
+231,UPI,Paid,2698.2,2025-07-07
+232,Cash on Delivery,Paid,997.2,2025-01-14
+233,UPI,Paid,1845.15,2025-08-03
+234,Debit Card,Paid,1718.1,2025-03-15
+235,UPI,Paid,1986.3,2025-06-04
+236,UPI,Paid,6734.5,2025-02-25
+237,Credit Card,Paid,2848.1,2025-06-16
+238,Cash on Delivery,Paid,5356.2,2025-11-22
+239,Cash on Delivery,Paid,897,2025-10-10
+240,Net Banking,Paid,8196,2025-02-08
+241,Cash on Delivery,Paid,4077.45,2025-02-10
+242,Debit Card,Paid,2595,2025-01-21
+243,Cash on Delivery,Paid,3486.25,2025-11-29
+244,Cash on Delivery,Paid,2698.2,2025-09-24
+245,Debit Card,Paid,1898,2025-01-15
+246,Credit Card,Paid,2998,2025-06-28
+247,Debit Card,Paid,648,2025-08-22
+248,Credit Card,Paid,5860.5,2025-02-28
+249,Credit Card,Paid,2047.25,2025-07-30
+250,Credit Card,Paid,565.65,2025-01-03
+251,Credit Card,Paid,9447.3,2025-04-08
+252,Cash on Delivery,Paid,2548.3,2025-07-19
+253,Credit Card,Paid,1497,2025-06-03
+254,Net Banking,Paid,4316.3,2025-03-15
+255,Credit Card,Paid,3228.3,2025-03-27
+256,Credit Card,Paid,5935.5,2025-01-08
+257,UPI,Paid,573.05,2025-08-16
+258,Credit Card,Paid,2555.3,2025-04-26
+259,Debit Card,Paid,908.1,2025-10-07
+260,Credit Card,Paid,4748.1,2025-02-24
+261,UPI,Paid,10329.6,2025-08-16
+262,Credit Card,Paid,8544.3,2025-11-13
+263,Debit Card,Paid,3695,2025-05-31
+264,Credit Card,Paid,5855.15,2025-03-19
+265,UPI,Paid,857.1,2025-08-23
+266,UPI,Paid,7801.3,2025-06-20
+267,Net Banking,Paid,3608.1,2025-08-09
+268,UPI,Paid,1697,2025-09-06
+269,Net Banking,Paid,620.55,2025-08-15
+270,Debit Card,Paid,2046,2025-02-17
+271,Credit Card,Paid,5397,2025-11-17
+272,Cash on Delivery,Paid,1397,2025-09-02
+273,Net Banking,Paid,3058.1,2025-06-25
+274,Credit Card,Paid,1998,2025-07-08
+275,Credit Card,Paid,498,2025-10-19
+276,UPI,Paid,5231.45,2025-08-17
+277,Credit Card,Paid,1628.15,2025-06-13
+278,Debit Card,Paid,1596,2025-01-17
+279,Credit Card,Paid,2078.1,2025-11-27
+280,Debit Card,Refunded,3507.3,2025-01-09
+281,UPI,Paid,1808.05,2025-03-31
+282,Debit Card,Paid,5665.5,2025-01-31
+283,Credit Card,Paid,863.15,2025-10-03
+284,Cash on Delivery,Paid,7135.2,2025-10-03
+285,Net Banking,Paid,1596,2025-05-08
+286,Credit Card,Paid,6535.45,2025-04-01
+287,Debit Card,Paid,3797.15,2025-03-06
+288,Net Banking,Paid,1448.1,2025-10-24
+289,UPI,Paid,1765.45,2025-03-22
+290,Net Banking,Paid,3299,2025-01-10
+291,Debit Card,Paid,5127.15,2025-06-14
+292,Cash on Delivery,Paid,6710.35,2025-01-30
+293,Cash on Delivery,Paid,1306.4,2025-07-11
+294,Cash on Delivery,Paid,3928.1,2025-04-13
+295,Net Banking,Failed,0,2025-01-08
+296,Credit Card,Refunded,6277.25,2025-02-03
+297,Cash on Delivery,Paid,3798,2025-02-13
+298,Debit Card,Paid,4300.35,2025-03-10
+299,Cash on Delivery,Failed,0,2025-02-11
+300,Debit Card,Paid,9051.15,2025-07-28
+301,Credit Card,Paid,10404.25,2025-06-20
+302,Net Banking,Paid,598,2025-10-09
+303,Net Banking,Paid,2496,2025-04-26
+304,Credit Card,Refunded,9471.05,2025-01-13
+305,Net Banking,Paid,4317.3,2025-08-11
+306,Net Banking,Failed,0,2025-04-23
+307,UPI,Paid,6598,2025-10-10
+308,Net Banking,Paid,6425.6,2025-10-08
+309,Debit Card,Paid,2205.3,2025-05-21
+310,Credit Card,Refunded,715.55,2025-10-27
+311,Net Banking,Paid,1998,2025-04-24
+312,Debit Card,Paid,3853.2,2025-06-14
+313,UPI,Paid,693.15,2025-09-12
+314,Credit Card,Failed,0,2025-06-19
+315,Credit Card,Paid,5836.2,2025-10-28
+316,Credit Card,Paid,3039.45,2025-06-05
+317,Cash on Delivery,Paid,3330.1,2025-10-17
+318,Cash on Delivery,Paid,2697,2025-04-02
+319,Credit Card,Paid,6286.05,2025-06-13
+320,UPI,Paid,3447.65,2025-06-15
